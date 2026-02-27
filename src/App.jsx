@@ -1,7 +1,7 @@
 import{ BrowserRouter, Router, Routes, Route } from 'react-router-dom'
 import Home from './Home'
 import About from './About'
-import Contact from './Contact'
+import Escri from './Escri.jsx'
 
 
 function App() {
@@ -11,9 +11,8 @@ function App() {
       <BrowserRouter>
         <Home></Home>
         <Routes>
-          <Route path='/' element={<Home></Home>}> </Route>
           <Route path='/acerca' element={<About></About>}> </Route>
-          <Route path='/contacto' element={<Contact></Contact>}> </Route>
+          <Route path='/Escri' element={<Escri></Escri>}> </Route>
         </Routes>
       </BrowserRouter>
     </div>

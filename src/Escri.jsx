@@ -1,14 +1,13 @@
 
-
-function Contact() {
+function Escri() {
 
     return (
         <div>
             <h1>
-                Contactanos
+                Escribenos...
             </h1>
         </div>
     )
 }
 
-export default Contact
+export default Escri

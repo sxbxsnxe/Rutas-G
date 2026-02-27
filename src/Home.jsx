@@ -9,7 +9,7 @@ function Home() {
                     <Link to='/acerca'>Acerca de nosotros</Link>
                 </li>
                 <li>
-                    <Link to='/contacto'>Contactanos</Link>
+                    <Link to='/Escri'>Escribenos</Link>
                 </li>
             </ul>
         </div>
